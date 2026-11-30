@@ -33,6 +33,7 @@ lifestyles/index.html      Lifestyles hub
 lifestyles/<slug>.html     Lifestyle pages
 lifestyles/get-started.html  Lead form (buy, sell, rent, rent out)
 lifestyles/contact.html    Private seller inquiry
+images/                    Press logos and portrait
 *.dc.html                  Shared layouts loaded by the pages — keep these
 support.js                 Page runtime (one copy per folder; keep all three)
 zh-hans.js, image-slot.js  Simplified Chinese conversion, image component
