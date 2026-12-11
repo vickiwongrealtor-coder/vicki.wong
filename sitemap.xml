@@ -1,81 +1,64 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://www.vicki-wong.com/</loc><lastmod>2026-11-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.vicki-wong.com/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.vicki-wong.com/?lang=zh-Hant"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.vicki-wong.com/?lang=zh-Hans"/>
-  </url>
-  <url><loc>https://www.vicki-wong.com/lifestyles/get-started</loc><lastmod>2026-11-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.vicki-wong.com/lifestyles/get-started?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.vicki-wong.com/lifestyles/get-started?lang=zh-Hant"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.vicki-wong.com/lifestyles/get-started?lang=zh-Hans"/>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/alameda</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/berkeley</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/castro-valley</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/cupertino</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/daly-city</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/dublin</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/fremont</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/hayward</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/los-altos-hills</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/menlo-park</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/mountain-view</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/oakland-hills</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/palo-alto</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/piedmont</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/san-francisco</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/san-jose</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/san-leandro</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/san-lorenzo</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/cities/union-city</loc><lastmod>2026-11-30</lastmod>
-  </url>
-  <url><loc>https://www.vicki-wong.com/lifestyles/contact</loc><lastmod>2026-11-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.vicki-wong.com/lifestyles/contact?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.vicki-wong.com/lifestyles/contact?lang=zh-Hant"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.vicki-wong.com/lifestyles/contact?lang=zh-Hans"/>
-  </url>
-  <url><loc>https://www.vicki-wong.com/lifestyles/equestrian</loc><lastmod>2026-11-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.vicki-wong.com/lifestyles/equestrian?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.vicki-wong.com/lifestyles/equestrian?lang=zh-Hant"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.vicki-wong.com/lifestyles/equestrian?lang=zh-Hans"/>
-  </url>
-  <url><loc>https://www.vicki-wong.com/lifestyles/golf</loc><lastmod>2026-11-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.vicki-wong.com/lifestyles/golf?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.vicki-wong.com/lifestyles/golf?lang=zh-Hant"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.vicki-wong.com/lifestyles/golf?lang=zh-Hans"/>
-  </url>
-  <url><loc>https://www.vicki-wong.com/lifestyles</loc><lastmod>2026-11-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.vicki-wong.com/lifestyles?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.vicki-wong.com/lifestyles?lang=zh-Hant"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.vicki-wong.com/lifestyles?lang=zh-Hans"/>
-  </url>
-  <url><loc>https://www.vicki-wong.com/lifestyles/metropolitan</loc><lastmod>2026-11-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.vicki-wong.com/lifestyles/metropolitan?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.vicki-wong.com/lifestyles/metropolitan?lang=zh-Hant"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.vicki-wong.com/lifestyles/metropolitan?lang=zh-Hans"/>
-  </url>
-  <url><loc>https://www.vicki-wong.com/lifestyles/wine-vineyard</loc><lastmod>2026-11-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.vicki-wong.com/lifestyles/wine-vineyard?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.vicki-wong.com/lifestyles/wine-vineyard?lang=zh-Hant"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.vicki-wong.com/lifestyles/wine-vineyard?lang=zh-Hans"/>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.vicki-wong.com/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://www.vicki-wong.com/blog/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.vicki-wong.com/blog/prop-19-property-tax-transfer/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.vicki-wong.com/blog/1031-exchange-guide/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.vicki-wong.com/blog/first-time-buyer-guide/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.vicki-wong.com/blog/first-time-seller-guide/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.vicki-wong.com/blog/divorce-family-home-california/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.vicki-wong.com/blog/inheritance-rights-living-trust-california/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.vicki-wong.com/blog/mortgage-buydown-explained/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.vicki-wong.com/blog/california-wildfire-home-insurance/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.vicki-wong.com/blog/what-lenders-check-mortgage-underwriting/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.vicki-wong.com/blog/east-bay-multi-unit-section-8-guide/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.vicki-wong.com/blog/mortgage-rates-rise-and-fall-buy-now-or-wait/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/san-francisco.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/daly-city.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/colma.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/brisbane.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/south-san-francisco.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/san-bruno.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/pacifica.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/half-moon-bay.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/millbrae.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/burlingame.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/hillsborough.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/san-mateo.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/foster-city.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/belmont.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/san-carlos.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/redwood-city.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/woodside.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/portola-valley.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/atherton.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/menlo-park.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/east-palo-alto.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/palo-alto.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/los-altos.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/los-altos-hills.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/mountain-view.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/sunnyvale.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/santa-clara.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/cupertino.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/san-jose.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/milpitas.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/campbell.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/saratoga.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/los-gatos.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/monte-sereno.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/morgan-hill.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/gilroy.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/castro-valley.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/fremont.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/hayward.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/dublin.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/union-city.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/san-leandro.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/san-lorenzo.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/alameda.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/oakland-hills.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/piedmont.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/berkeley.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.vicki-wong.com/cities/el-cerrito.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
